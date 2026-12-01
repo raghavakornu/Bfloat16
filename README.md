@@ -45,6 +45,7 @@ File - What it is
 - `tbforbfloat16.v` - Testbench file with testcases
 - `top_bfloat.v` - Connects the core file to FPGA Implementation (switches - input, LEDs - output)
 - `Basys-3-Master.xdc` - Pin constraints for the Basys3
+- `bfloat16_project_report` - Project Report
 
 **In our design the order of select values (00 -> 01 -> 11-> 10 -> 11) matters. Why?**
 
